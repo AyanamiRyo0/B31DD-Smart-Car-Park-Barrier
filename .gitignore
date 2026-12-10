@@ -1,6 +1,7 @@
 ﻿# Only the project itself goes to GitHub: source, project files, docs for readers, photos, logs.
 # Large videos, tools, course material, editing intermediates and old files stay local.
-video/
+video/*
+!video/B31DD_demo_v4.mp4
 old/
 01_reference/
 03_tools/

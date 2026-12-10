@@ -5,7 +5,7 @@ A smart car-park barrier on an ATmega328P, written in register-level C without A
 libraries: an ultrasonic sensor detects cars, a servo barrier opens after a 2 s stop when a
 space is free, and the LCD, LEDs and a UART log show the status.
 
-Demo video: <VIDEO_URL_TO_BE_ADDED>
+Demo video: https://youtu.be/U3fVVkitNSE
 
 Techniques used (7 of 7): Digital I/O, Timers, Interrupts, ADC, PWM + servo, Serial UART, LCD.
 

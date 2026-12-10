@@ -4,7 +4,7 @@ A smart car-park entrance barrier on an **ATmega328P**, written in **register-le
 An ultrasonic sensor detects a car at the gate; if the car waits 2 s and a space is free, a servo lifts the barrier, and it closes 3 s after the car leaves.
 The LCD, three LEDs and a time-stamped UART log show the free spaces and the system state.
 
-**Demo video:** _link to be added_
+**Demo video:** https://youtu.be/U3fVVkitNSE
 
 ## Features
 - Ultrasonic distance measurement (HC-SR04) with median-of-3 filtering and 2 cm hysteresis

@@ -1,0 +1,31 @@
+B31DD Mini Project - Smart Car-Park Barrier
+Statement on the use of AI tools
+=========================================
+
+AI tool used: Claude (Anthropic), an AI assistant.
+
+What the AI assisted with:
+- Writing and explaining the register-level C source code
+  (main.c, uart, tick, leds, buttons, lcd, adc, servo, ultrasonic modules),
+  developed step by step (I/O, timer, interrupts, LCD, ADC, PWM/servo,
+  ultrasonic sensor, full state machine).
+- Drawing the breadboard wiring diagrams.
+- Helper scripts for uploading (avrdude) and the serial terminal on the PC.
+- Suggestions for testing, debugging and documentation.
+- Demo video: editing (sync, picture-in-picture, speed-up), caption cards and the
+  narration script were produced with AI assistance; the voice-over uses Windows
+  text-to-speech (Microsoft Zira). The footage was filmed by me.
+
+What I did myself:
+- Choosing the project idea and the components.
+- Building and wiring all of the hardware on the breadboard.
+- Building, uploading and testing every step on the real board,
+  and reporting the results back.
+- Finding and fixing hardware faults (e.g. a 5V-GND short from the
+  ultrasonic sensor placement, swapped red/green LEDs, the servo arm).
+- Calibrating the servo and the threshold, and running the full demo.
+- Recording the demo video and giving the live demonstration in the lab.
+
+I understand and can explain all of the code and the design in this project.
+
+Name: ______________________    Date: ______________

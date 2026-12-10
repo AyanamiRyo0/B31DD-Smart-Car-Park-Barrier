@@ -1,0 +1,11 @@
+﻿
+[01:47:46] >> sent 's'
+[01:47:46] [20.445 s] state=IDLE spaces=5/5 dist=66cm thr=17cm entries=0 exits=0
+[01:47:55] >> sent 'o'
+[01:47:55] [28.917 s] OPEN (PC command)
+[01:47:55] [28.946 s] -> OPEN
+[01:47:58] [32.021 s] CLOSE (car gone 3 s)
+[01:47:58] [32.053 s] -> IDLE
+[01:47:59] >> sent 'c'
+[01:47:59] [32.924 s] CLOSE (PC command)
+[01:47:59] [32.954 s] -> IDLE

@@ -1,0 +1,80 @@
+﻿
+[19:38:14] 
+[19:38:14] === B31DD smart car-park barrier ===
+[19:38:14] Commands: o=open  c=close  s=status  r=reset spaces  h=help
+[19:38:14] [0.162 s] -> IDLE
+[19:38:38] [24.283 s] -> APPROACH
+[19:38:41] [26.684 s] -> IDLE
+[19:38:42] [27.884 s] -> APPROACH
+[19:38:44] [29.783 s] -> WAITING
+[19:38:46] [31.783 s] ENTRY  dist=13cm  spaces=4
+[19:38:46] [31.821 s] OPEN (car stopped 2 s)
+[19:38:46] [31.858 s] -> OPEN
+[19:38:50] [36.089 s] CLOSE (car gone 3 s)
+[19:38:50] [36.121 s] -> IDLE
+[19:38:52] [38.183 s] -> APPROACH
+[19:38:53] [39.383 s] -> WAITING
+[19:38:55] [41.483 s] ENTRY  dist=13cm  spaces=3
+[19:38:55] [41.521 s] OPEN (car stopped 2 s)
+[19:38:55] [41.558 s] -> OPEN
+[19:39:01] [46.889 s] CLOSE (car gone 3 s)
+[19:39:01] [46.921 s] -> IDLE
+[19:39:03] [48.684 s] -> APPROACH
+[19:39:04] [50.183 s] -> WAITING
+[19:39:06] [52.283 s] ENTRY  dist=12cm  spaces=2
+[19:39:06] [52.321 s] OPEN (car stopped 2 s)
+[19:39:06] [52.358 s] -> OPEN
+[19:39:11] [57.489 s] CLOSE (car gone 3 s)
+[19:39:11] [57.521 s] -> IDLE
+[19:39:14] [59.983 s] -> APPROACH
+[19:39:14] [60.583 s] -> WAITING
+[19:39:17] [62.683 s] ENTRY  dist=11cm  spaces=1
+[19:39:17] [62.721 s] OPEN (car stopped 2 s)
+[19:39:17] [62.757 s] -> OPEN
+[19:39:22] [68.189 s] CLOSE (car gone 3 s)
+[19:39:22] [68.221 s] -> IDLE
+[19:39:24] [70.284 s] -> APPROACH
+[19:39:25] [71.083 s] -> WAITING
+[19:39:27] [73.183 s] ENTRY  dist=12cm  spaces=0
+[19:39:27] [73.221 s] OPEN (car stopped 2 s)
+[19:39:27] [73.258 s] -> OPEN
+[19:39:32] [78.189 s] CLOSE (car gone 3 s)
+[19:39:32] [78.221 s] -> IDLE
+[19:39:34] [79.884 s] -> APPROACH
+[19:39:35] [81.083 s] -> FULL
+[19:39:47] [93.521 s] EXIT  spaces=1
+[19:39:47] [93.547 s] -> IDLE
+[19:39:47] [93.583 s] -> WAITING
+[19:39:50] [95.683 s] ENTRY  dist=9cm  spaces=0
+[19:39:50] [95.720 s] OPEN (car stopped 2 s)
+[19:39:50] [95.756 s] -> OPEN
+[19:39:54] [100.289 s] CLOSE (car gone 3 s)
+[19:39:54] [100.322 s] -> IDLE
+[19:39:57] [103.139 s] OPEN (button 1)
+[19:39:57] [103.167 s] -> OPEN
+[19:40:00] [106.195 s] CLOSE (car gone 3 s)
+[19:40:00] [106.228 s] -> IDLE
+[19:40:02] [108.619 s] OPEN (button 1)
+[19:40:03] [108.647 s] -> OPEN
+[19:40:06] [111.695 s] CLOSE (car gone 3 s)
+[19:40:06] [111.728 s] -> IDLE
+[19:40:10] >> sent 's'
+[19:40:10] [116.193 s] state=IDLE spaces=0/5 dist=117cm thr=15cm entries=6 exits=1
+[19:40:16] >> sent 'o'
+[19:40:16] [121.888 s] OPEN (PC command)
+[19:40:16] [121.918 s] -> OPEN
+[19:40:17] >> sent 'c'
+[19:40:17] [123.041 s] CLOSE (PC command)
+[19:40:17] [123.072 s] -> IDLE
+[19:40:18] >> sent 'o'
+[19:40:18] [124.205 s] OPEN (PC command)
+[19:40:18] [124.236 s] -> OPEN
+[19:40:19] >> sent 'c'
+[19:40:19] [125.354 s] CLOSE (PC command)
+[19:40:19] [125.385 s] -> IDLE
+[19:40:22] >> sent 'r'
+[19:40:22] [127.803 s] spaces reset to 5
+[19:40:24] >> sent 'r'
+[19:40:24] [130.026 s] spaces reset to 5
+[19:40:26] >> sent 'h'
+[19:40:26] Commands: o=open  c=close  s=status  r=reset spaces  h=help

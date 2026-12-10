@@ -1,0 +1,19 @@
+﻿# Only the project itself goes to GitHub: source, project files, docs for readers, photos, logs.
+# Large videos, tools, course material, editing intermediates and old files stay local.
+video/
+old/
+01_reference/
+03_tools/
+submission/
+docs/
+Debug/
+.vs/
+HANDOVER.md
+*.elf
+*.o
+*.map
+*.lss
+*.bak
+serial_log.txt
+upload_log.txt
+serial_monitor.ps1

@@ -1,0 +1,106 @@
+﻿
+[01:41:32] [10.782 s] -> WAITING
+[01:41:32] [11.286 s] -> IDLE
+[01:42:56] [95.183 s] -> APPROACH
+[01:42:59] [97.686 s] -> IDLE
+[01:43:02] [100.383 s] -> APPROACH
+[01:43:07] [106.188 s] -> IDLE
+[01:43:08] [106.583 s] -> APPROACH
+[01:43:08] [106.985 s] -> IDLE
+[01:43:08] [107.184 s] -> APPROACH
+[01:43:09] [108.287 s] -> IDLE
+[01:43:10] [108.483 s] -> APPROACH
+[01:43:10] [108.685 s] -> IDLE
+[01:43:12] [110.483 s] -> APPROACH
+[01:43:17] [115.583 s] -> WAITING
+[01:43:19] [117.583 s] ENTRY  dist=14cm  spaces=4
+[01:43:19] [117.622 s] OPEN (car stopped 2 s)
+[01:43:19] [117.660 s] -> OPEN
+[01:43:23] [122.086 s] CLOSE (car gone 3 s)
+[01:43:23] [122.119 s] -> IDLE
+[01:43:46] [144.638 s] OPEN (button 1)
+[01:43:46] [144.666 s] -> OPEN
+[01:43:47] [145.679 s] OPEN (button 1)
+[01:43:47] [145.707 s] -> OPEN
+[01:43:50] [148.787 s] CLOSE (car gone 3 s)
+[01:43:50] [148.820 s] -> IDLE
+[01:43:58] [156.495 s] OPEN (button 1)
+[01:43:58] [156.523 s] -> OPEN
+[01:44:01] [159.603 s] CLOSE (car gone 3 s)
+[01:44:01] [159.636 s] -> IDLE
+[01:44:02] [161.232 s] OPEN (button 1)
+[01:44:02] [161.260 s] -> OPEN
+[01:44:06] [164.340 s] CLOSE (car gone 3 s)
+[01:44:06] [164.373 s] -> IDLE
+[01:44:07] [165.796 s] OPEN (button 1)
+[01:44:07] [165.824 s] -> OPEN
+[01:44:10] [168.855 s] CLOSE (car gone 3 s)
+[01:44:10] [168.888 s] -> IDLE
+[01:44:13] [171.673 s] OPEN (button 1)
+[01:44:13] [171.701 s] -> OPEN
+[01:44:16] [174.781 s] CLOSE (car gone 3 s)
+[01:44:16] [174.814 s] -> IDLE
+[01:44:21] [179.697 s] OPEN (button 1)
+[01:44:21] [179.725 s] -> OPEN
+[01:44:24] [182.805 s] CLOSE (car gone 3 s)
+[01:44:24] [182.838 s] -> IDLE
+[01:44:34] [192.362 s] -> APPROACH
+[01:44:34] [192.664 s] -> IDLE
+[01:44:35] >> sent 's'
+[01:44:35] [194.279 s] state=IDLE spaces=4/5 dist=66cm thr=17cm entries=1 exits=0
+[01:44:39] [197.864 s] OPEN (button 1)
+[01:44:39] [197.892 s] -> OPEN
+[01:44:42] [200.964 s] CLOSE (car gone 3 s)
+[01:44:42] [200.997 s] -> IDLE
+[01:44:42] [201.362 s] -> APPROACH
+[01:44:43] [201.664 s] -> IDLE
+[01:44:45] >> sent 's'
+[01:44:45] [204.218 s] state=IDLE spaces=4/5 dist=67cm thr=17cm entries=1 exits=0
+[01:44:52] [210.991 s] -> APPROACH
+[01:44:53] [212.191 s] -> WAITING
+[01:44:55] [214.291 s] ENTRY  dist=11cm  spaces=3
+[01:44:56] [214.330 s] OPEN (car stopped 2 s)
+[01:44:56] [214.368 s] -> OPEN
+[01:45:00] [219.096 s] CLOSE (car gone 3 s)
+[01:45:00] [219.129 s] -> IDLE
+[01:45:05] >> sent 's'
+[01:45:06] [224.390 s] state=IDLE spaces=3/5 dist=66cm thr=17cm entries=2 exits=0
+[01:45:14] [232.564 s] -> APPROACH
+[01:45:15] [233.764 s] -> WAITING
+[01:45:16] [234.966 s] -> APPROACH
+[01:45:16] [235.164 s] -> WAITING
+[01:45:18] [237.264 s] ENTRY  dist=10cm  spaces=2
+[01:45:18] [237.303 s] OPEN (car stopped 2 s)
+[01:45:18] [237.341 s] -> OPEN
+[01:45:22] [241.167 s] CLOSE (car gone 3 s)
+[01:45:22] [241.200 s] -> IDLE
+[01:45:25] [243.664 s] -> APPROACH
+[01:45:26] [244.864 s] -> WAITING
+[01:45:28] [246.964 s] ENTRY  dist=11cm  spaces=1
+[01:45:28] [247.003 s] OPEN (car stopped 2 s)
+[01:45:28] [247.041 s] -> OPEN
+[01:45:32] [250.569 s] CLOSE (car gone 3 s)
+[01:45:32] [250.602 s] -> IDLE
+[01:45:38] [256.366 s] -> APPROACH
+[01:45:38] [257.266 s] -> WAITING
+[01:45:41] [259.366 s] ENTRY  dist=10cm  spaces=0
+[01:45:41] [259.405 s] OPEN (car stopped 2 s)
+[01:45:41] [259.443 s] -> OPEN
+[01:45:51] [269.669 s] CLOSE (car gone 3 s)
+[01:45:51] [269.702 s] -> IDLE
+[01:46:00] >> sent 's'
+[01:46:00] [278.444 s] state=IDLE spaces=0/5 dist=66cm thr=17cm entries=5 exits=0
+[01:46:05] [283.618 s] -> APPROACH
+[01:46:06] [284.618 s] -> FULL
+[01:46:09] [287.921 s] -> IDLE
+[01:46:13] [291.388 s] EXIT  spaces=1
+[01:46:14] [292.829 s] EXIT  spaces=2
+[01:46:15] [293.692 s] EXIT  spaces=3
+[01:46:15] [294.238 s] EXIT  spaces=4
+[01:46:16] [294.678 s] EXIT  spaces=5
+[01:46:16] [295.137 s] EXIT  spaces=5
+[01:46:23] [302.020 s] -> APPROACH
+[01:46:23] [302.320 s] -> WAITING
+[01:46:25] [303.423 s] -> IDLE
+[01:46:25] [303.620 s] -> WAITING
+[01:46:25] [303.823 s] -> IDLE

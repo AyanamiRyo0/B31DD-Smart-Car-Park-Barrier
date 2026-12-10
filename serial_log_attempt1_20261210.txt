@@ -1,0 +1,12 @@
+﻿
+[19:37:03] 
+[19:37:04] === B31DD smart car-park barrier ===
+[19:37:04] Commands: o=open  c=close  s=status  r=reset spaces  h=help
+[19:37:04] [0.162 s] -> IDLE
+[19:37:11] [7.783 s] -> APPROACH
+[19:37:12] [8.983 s] -> WAITING
+[19:37:15] [11.083 s] ENTRY  dist=10cm  spaces=4
+[19:37:15] [11.121 s] OPEN (car stopped 2 s)
+[19:37:15] [11.157 s] -> OPEN
+[19:37:19] [15.289 s] CLOSE (car gone 3 s)
+[19:37:19] [15.321 s] -> IDLE
